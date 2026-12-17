@@ -1,0 +1,10 @@
+{
+  "category": "packaging",
+  "image_auroc": 0.5,
+  "pixel_auroc": 0.5,
+  "train_time": 14.809691667556763,
+  "eval_time": 3.7601535320281982,
+  "num_train": 100,
+  "num_test": 23,
+  "num_anomaly": 23
+}

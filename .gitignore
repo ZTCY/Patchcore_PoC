@@ -1,0 +1,15 @@
+# MVTec AD dataset (downloaded at runtime via kagglehub)
+dataset/mvtec/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (large binaries)
+*.pkl
+*.faiss
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
